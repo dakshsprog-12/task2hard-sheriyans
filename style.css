@@ -1,0 +1,232 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html,body
+{
+    height: 100%;
+    width: 100%;
+}
+main{
+    display: flex;
+    height: 100%;
+    width: 100%;
+}
+.left{
+    width: 50%;
+    background-color: rgb(241, 241, 241);
+}
+.left nav{
+    padding: 2vw;
+    font-size: 2vw;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+    display: flex;
+    gap: 12vw;
+    align-items: center;
+}
+.sbox{
+    display: flex;
+    background-color: rgb(211, 211, 211);
+    color: rgb(107, 107, 107);
+    font-size: 1.3vw;
+    font-weight: 100;
+    height: 2.7vw;
+    width: 20vw;
+    align-items: center;
+    border-radius: 25px;
+    padding: 0.7vw;
+    gap: 3vw;
+}
+.ldata{
+    display: flex;
+    /* background-color: beige; */
+    height: 30vw;
+    display: flex;
+    margin-top: 7vw;
+    align-items: center;
+}
+.left .class{
+    font-family: cursive;
+    rotate: 270deg;
+    font-size: 4vw;
+}
+.information{
+    margin-left: -3.5vw;
+    width: 17vw;
+}
+.left .info{
+    margin-bottom: 1.3vw;
+    margin-top: 1.3vw;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 1vw;
+}
+.h{
+    font-size: 1.2vw;
+    font-weight: 900;
+    margin-bottom: 0.3vw;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.f{
+    font-size: 1.2vw;
+}
+.dot{
+    height: 0.6vw;
+    width: 0.6vw;
+    border-radius: 50%;
+    background-color: red;
+}
+.right{
+    width: 50%;
+    background-color: rgb(232, 56, 56);
+}
+.right nav{
+    display: flex;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+    font-weight: 300;
+    justify-content: space-around;
+    align-items: center;
+    padding: 2.7vw;
+    font-size: 1.2vw;
+}
+.image img{
+    position: absolute;
+    height: 45vw;
+    margin-top: 1.5vw;
+    margin-left: -12.1vw;
+}
+.infor{
+    height: 40vw;
+    width: 30vw;
+    margin-left: 12vw;
+
+}
+.name
+{
+    width: 15vw;
+    text-align: center;
+    color: white;
+    padding-top: 6vw;
+    padding-left: 5.7vw;
+    font-size: 3.1vw;
+
+}
+.info-card{
+    width: 30vw;
+    padding-top:3vw ;
+    padding-left:5vw ;
+    color: #f7e6c5;
+    font-family: sans-serif;
+}
+
+.top-section{
+    display: flex;
+    gap: 1.302vw;
+    margin-bottom: 2.604vw;
+}
+
+.bug-box{
+    text-align: center;
+}
+
+.bug-box i{
+    font-size: 5vw;
+}
+
+.bug-box p{
+    margin-top: 0.521vw;
+    font-size: 1vw;
+}
+
+.divider{
+    width: 0.052vw;
+    background: rgba(255,255,255,0.5);
+}
+
+.details{
+    display: flex;
+    flex-direction: column;
+    gap: 1.042vw;
+}
+
+.detail{
+    display: flex;
+    gap: 0.938vw;
+    align-items: flex-start;
+    align-items: center;
+}
+
+.detail i{
+    font-size: 2vw;
+}
+
+.detail span{
+    font-size: 0.781vw;
+    font-weight: 500;
+}
+
+.detail p{
+    margin-top: 0.156vw;
+    font-size: 0.781vw;
+}
+
+.price{
+    font-size: 2.031vw;
+    margin-bottom: 2.604vw;
+    color: #f7e6c5;
+}
+
+.toggle-group{
+    display: flex;
+    flex-direction: column;
+    gap: 0.521vw;
+    margin-bottom: 2.604vw;
+}
+
+.switch-row{
+    display: flex;
+    align-items: center;
+    gap: 0.938vw;
+    cursor: pointer;
+}
+
+.switch-row input{
+    display: none;
+}
+
+.slider{
+    width: 2.5vw;
+    height: 1.354vw;
+    background: rgba(255,255,255,0.3);
+    border-radius: 1.563vw;
+    position: relative;
+}
+
+.slider::before{
+    content: "";
+    width: 1.146vw;
+    height: 1.146vw;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 0.104vw;
+    left: 0.104vw;
+}
+
+.switch-row p{
+    font-size: 0.833vw;
+}
+
+.collection-btn{
+    width: 70%;
+    border: none;
+    background: #f7e6c5;
+    color: #222;
+    padding: 1.146vw;
+    border-radius: 0.729vw;
+    font-size:0.781vw;
+    cursor: pointer;
+}
